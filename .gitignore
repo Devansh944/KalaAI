@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+content_data/
+style_data/
+experiment/
+optimizer_*.pth
+static/uploads/*
