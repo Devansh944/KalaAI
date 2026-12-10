@@ -1,10 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch
 torchvision
 flask
 flask-wtf
 flask-bootstrap
 wtforms
-gunicorn
 pillow
-numpy
-tqdm
+gunicorn
